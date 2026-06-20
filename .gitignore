@@ -1,0 +1,7 @@
+# Compiled binary
+/cc-search
+
+# Go build / test artifacts
+*.exe
+*.test
+*.out
